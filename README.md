@@ -14,4 +14,3 @@ This project displays a personal profile with styling, layout, and visual effect
 - HTML5
 - CSS3
 
-## 📂 Project Structure
